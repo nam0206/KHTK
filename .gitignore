@@ -1,0 +1,9 @@
+results/
+__pycache__/
+# Local/restricted ADNI data, including source, references, manifests and derivatives
+/data/raw/mri/*
+!/data/README.md
+/.venv/
+# Keep heavy MRI NIfTI volumes out of clean code repo
+/data/processed/mri/nifti/
+/data/raw/mri/
